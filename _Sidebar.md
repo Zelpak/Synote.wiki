@@ -1,0 +1,4 @@
+- **Version**: 1.0.0
+- **Date Of Creation**: 4/9/2025
+- **License**: MIT License
+- **Contact**: [sikatrick@gmail.com](mailto:sikatrick@gmail.com)
