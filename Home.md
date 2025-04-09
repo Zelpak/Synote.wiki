@@ -66,12 +66,11 @@ Synote comes with the following features:
 
 ### Opening an Existing Note
 
-1. Click **File > Open**.
+1. Click **Open**.
 2. Browse for the file you want to open and click **Open**.
 
 ### Customization
-
-You can change the appearance of Synote by going to **Settings** and choosing a theme or adjusting font sizes.
+All customizations are in the bottom.
 
 ---
 
@@ -124,7 +123,7 @@ Please refer to our [Contribution Guidelines](CONTRIBUTING.md) for more details.
 
 - If the UI is not displaying correctly, try adjusting the resolution or switching themes in the settings.
 
-If you're encountering other issues, please visit our [Issues page](https://github.com/your-repo/issues) to report a bug.
+If you're encountering other issues, please visit our [Issues page](https://github.com/Synote/issues) to report a bug.
 
 ---
 
